@@ -11,6 +11,17 @@
 and multi-model systems.** Built around a single organising principle:
 the people the system serves must always be in control of it.
 
+## Proposal for public review: keeping humans in the loop
+
+**[Read the short version: "Not for human escalation"](docs/oversight/NOT_FOR_HUMAN_ESCALATION.md)**
+
+Full specifications:
+- [OVERSIGHT_DENSITY v3](docs/oversight/OVERSIGHT_DENSITY_v3.md): independent human oversight of agent work
+- [OBJECTION_CHANNEL v2](docs/oversight/OBJECTION_CHANNEL_v2.md): agents may refuse openly, never resist covertly
+
+These are **draft proposals**, not implemented or tested code. They were reviewed by AI systems, not
+independent human experts. Criticism is welcome, especially cases where these rules would make the wrong call.
+
 **Read [CONSTITUTION.md](CONSTITUTION.md) first** — or, for the plain-language version,
 **[THE_FAMILY_TABLE.md](THE_FAMILY_TABLE.md)**: what a safe robot actually means, in
 fifteen rules you'd want at your own family table, before any code.
